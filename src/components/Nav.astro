@@ -1,0 +1,79 @@
+---
+import Container from "./Container.astro";
+import Button from "./button.astro";
+---
+
+<script>
+  const $NavBody = document.getElementById("NavBody");
+  const $NavHeader = document.getElementById("NavHeader");
+  const $CloseMenu = document.getElementById("CloseMenu");
+  const $OpenMenu = document.getElementById("OpenMenu");
+
+  $OpenMenu?.addEventListener("click", () => {
+    $NavHeader?.classList.toggle("hidden");
+    $NavBody?.classList.toggle("hidden");
+    $OpenMenu?.classList.toggle("hidden");
+    document.body.style.overflow = "hidden";
+  });
+
+  $CloseMenu?.addEventListener("click", () => {
+    $NavHeader?.classList.toggle("hidden");
+    $NavBody?.classList.toggle("hidden");
+    $CloseMenu?.classList.toggle("hidden");
+    document.body.style.overflow = "";
+  });
+
+  if ($NavHeader?.classList.contains("hidden")) {
+    document.body.style.overflow = "hidden";
+  } else {
+    document.body.style.overflow = "";
+  }
+  
+</script>
+<Container>
+  <!-- Desktop -->
+  <nav class="hidden lg:flex justify-between items-center my-4 m-auto">
+    <a href="/" class="text-2xl font-Indie font-bold">Dela-Flowers</a>
+    <ul class="flex gap-8 bg-White">
+      <a href="/" class="hover:text-Olivo hover:duration-200">Inicio</a>
+      <a href="/acerca" class="hover:text-Olivo hover:duration-200">Acerca</a>
+      <a href="/#Services" class="hover:text-Olivo hover:duration-200"
+        >Servicios</a
+      >
+      <a href="/galeria" class="hover:text-Olivo hover:duration-200">Galería</a>
+    </ul>
+    <Button text="Contactar" />
+  </nav>
+
+  <nav class="absolute left-0 z-50 lg:hidden">
+    <div class="flex gap-4 items-center ml-4 mt-8" id="NavHeader">
+      <i
+        class="lg:hidden fa-solid fa-bars text-3xl hover:scale-90 hover:duration-200 hover:cursor-pointer"
+        id="OpenMenu"></i>
+      <a href="/" class="text-2xl font-Indie font-bold">Dela-Flowers</a>
+    </div>
+
+    <div
+      class="hidden w-[40dvw] bg-Olivo border-r-White border-r-2 text-White py-4"
+      id="NavBody"
+    >
+      <div class="flex gap-4 items-center ml-4 mt-4">
+        <a href="/" class="text-2xl font-Indie font-bold">Dela-Flowers</a>
+        <div
+          class="bg-red-800 text-White p-2 rounded-full size-8 flex justify-center items-center"
+        >
+          <i
+            class="lg:hidden fa-solid fa-xmark text-2xl hover:scale-90 hover:duration-200 hover:cursor-pointer"
+            id="CloseMenu"></i>
+        </div>
+      </div>
+
+      <ul class="flex flex-col gap-2 h-dvh pt-4 text-Black">
+        <a href="/" class="bg-White text-center py-4">Inicio</a>
+        <a href="/acerca" class="bg-White text-center py-4">Acerca</a>
+        <a href="/#Services" class="bg-White text-center py-4">Servicios</a>
+        <a href="/galeria" class="bg-White text-center py-4">Galería</a>
+      </ul>
+    </div>
+  </nav>
+</Container>

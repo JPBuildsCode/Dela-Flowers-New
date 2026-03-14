@@ -1,11 +1,156 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
+import Container from "../components/Container.astro";
+import Button from "../components/button.astro";
+import Service from "../components/Service.astro";
+import UX from "../components/UX.astro";
+import Comment from "../components/Comment.astro";
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
 <Layout>
-	<Welcome />
+  <Container>
+    <header
+      class="flex flex-col md:grid grid-cols-2 gap-2 mt-24"
+      data-aos="fade-left"
+    >
+      <section class="md:pr-6 flex flex-col justify-center">
+        <h1 class="font-Indie text-6xl text-balance font-bold">
+          Dela Flowers - Artesania Amigurumi
+        </h1>
+        <p class="mt-12 mb-6">
+          Descubre el mundo de los Amigurumis. Nuestros amigurumis hechos a mano
+          son suaves, tiernos y llenos de encanto. Cada pieza es una obra de
+          arte única, creada con amor y atención al detalle. Explora nuestra
+          colección de creaciones personalizadas y regalos únicos, y encuentra
+          el compañero perfecto para cualquier ocasión.
+        </p>
+        <Button text="Aprender más" />
+      </section>
+      <section>
+        <img
+          src="/IMGS/Hero-1.webp"
+          alt="Hero image #1"
+          class="rounded-lg block w-full h-96 object-cover object-center"
+        />
+      </section>
+    </header>
+
+    <section class="mt-12 mb-24" data-aos="fade-right">
+      <section class="flex flex-col gap-4">
+        <h2 class="text-center font-bold text-xl">Acerca de los Amigurumis</h2>
+        <hr class="border-4 border-Olivo mb-6 w-1/2 m-auto" />
+      </section>
+
+      <section
+        class="flex flex-col md:grid grid-cols-2 gap-2"
+        data-aos="fade-left"
+      >
+        <div class="md:pr-6 flex flex-col justify-center">
+          <h3 class="font-bold text-lg">Descubre el arte del Amigurumi</h3>
+          <p class="my-6">
+            Amigurumi es una forma de arte tradicional japonesa que consiste en
+            tejer Figuras 3D con hilo. Es conocido por sus formas suaves y
+            redondeadas y detalles delicados. En Dela Flowers, nos
+            especializamos en el arte de amigurumi, creando peluches únicos y
+            encantadores que son perfectos para abrazar, decorar o regalar.
+            Nuestras creaciones hechas a mano son elaborado con cuidado y
+            atención al detalle,asegurando que cada pieza sea una obra de arte
+            única.
+          </p>
+
+          <Button text="Aprender más" />
+        </div>
+        <img
+          src="/IMGS/Hero-2.webp"
+          alt="Hero image #2"
+          class="block w-full h-80 object-cover object-center rounded-lg"
+        />
+      </section>
+    </section>
+
+    <section data-aos="fade-right" id="Services">
+      <div class="flex flex-col gap-4">
+        <h2 class="text-center font-bold text-xl">¿Que servicios ofrecemos?</h2>
+        <hr class="border-4 border-Olivo mb-6 w-1/2 m-auto" />
+      </div>
+
+      <div class="flex flex-col md:grid grid-cols-3 gap-6">
+        <Service
+          img="/IMGS/Services/Ami-1.webp"
+          alt="Creación personalizada"
+          title="Creación personalizada"
+          description="Permítanos crear una pieza única solo para usted o sus seres queridos con nuestras creaciones de amigurumi personalizadas."
+        />
+
+        <Service
+          img="/IMGS/Services/Ami-2.webp"
+          alt="Amigurumis Suaves"
+          title="Amigurumis Suaves"
+          description="Encuentra el Amigurumi suave y tierno perfecto para acurrucarte o decorar entre nuestra colección de creaciones hechas a mano."
+        />
+
+        <Service
+          img="/IMGS/Services/Ami-3.webp"
+          alt="Regalos Unicos"
+          title="Regalos Unicos"
+          description="Impresione a sus seres queridos con un regalo único y atento de nuestra colección de piezas de amigurumi hechas a mano."
+        />
+      </div>
+    </section>
+
+    <section class="mt-12" data-aos="fade-left">
+      <div class="flex flex-col gap-4">
+        <h2 class="text-center font-bold text-xl">Experiencia de usuario</h2>
+        <hr class="border-4 border-Olivo mb-6 w-1/2 m-auto" />
+      </div>
+
+      <div class="flex flex-col md:grid grid-cols-3 gap-6">
+        <UX
+          title="Arte Amigurumi"
+          paragraph="Con años de experiencia en el arte del amigurumi, creamos peluches suaves, tiernos y llenos de personalidad. Utilizamos materiales de alta calidad, como el algodón o la lana, y prestamos mucha atención al detalle para que cada pieza sea una obra de arte única."
+        />
+        <UX
+          title="Artesania hecha a mano"
+          paragraph="Todos nuestros Amigurumis están hechos a mano con cuidado y atención al detalle. Estamos orgullosos de nuestra artesanía y utilizamos técnicas tradicionales de amigurumi para crear peluches suaves, duraderos y llenos de encanto."
+        />
+        <UX
+          title="Atencion a los detalles"
+          paragraph="En Dela Flowers creemos que los detalles marcan la diferencia. Prestamos mucha atención a cada aspecto de nuestros peluches, desde sus expresiones faciales hasta su ropa y accesorios. Nuestra dedicación al detalle garantiza que cada peluche sea una obra de arte única."
+        />
+      </div>
+    </section>
+
+    <section class="my-12" data-aos="fade-right">
+      <div class="flex flex-col gap-4">
+        <h2 class="text-center font-bold text-xl">
+          Opiniones de nuestros clientes
+        </h2>
+        <hr class="border-4 border-Olivo mb-6 w-1/2 m-auto" />
+      </div>
+
+      <div class="flex flex-col md:grid grid-cols-3 gap-6">
+        <Comment
+          img="/IMGS/Clients/P1.webp"
+          alt="Cliente #1"
+          comment="¡Los peluches de Dela Flowers son simplemente adorables! Son suaves, tiernos y llenos de personalidad. Me encanta la atención al detalle y los diseños únicos."
+          name="Iris del Mar"
+        />
+        <Comment
+          img="/IMGS/Clients/P2.webp"
+          alt="Cliente #2"
+          comment="¡Pedí un peluche personalizado de un pulpo y quedó incluso mejor de lo que imaginaba! La artesanía es de primer nivel y la atención al detalle es impresionante."
+          name="Alegría Luna"
+        />
+        <Comment
+          img="/IMGS/Clients/P3.webp"
+          alt="Cliente #4"
+          comment="Compré un peluche de ballena como regalo para mi sobrina y ¡le encanta! El peluche es suave y tierno, y su diseño único lo convierte en un regalo especial e inolvidable."
+          name="Aurora Estrella"
+        />
+      </div>
+    </section>
+  </Container>
 </Layout>

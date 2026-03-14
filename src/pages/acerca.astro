@@ -1,0 +1,86 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Container from "../components/Container.astro";
+import Service from "../components/Service.astro";
+---
+
+<Layout>
+  <Container>
+    <div class="flex flex-col gap-4 mt-24">
+      <h2 class="text-center font-bold text-xl">Acerca de nosotros</h2>
+      <hr class="border-4 border-Olivo mb-6 w-1/2 m-auto" />
+    </div>
+
+    <section data-aos="fade-left">
+      <h1 class="text-center text-xl bg-Olivo text-White p-2 rounded-lg">
+        Dela Flowers
+      </h1>
+      <div class="flex flex-col md:grid grid-cols-2 gap-2 my-4">
+        <article>
+          <img
+            src="/IMGS/Hero-2.webp"
+            alt="Imagen de ejemplo de amigurumis"
+            class="rounded-lg h-96 w-full object-cover object-center"
+          />
+        </article>
+        <article class="flex justify-center flex-col gap-4">
+          <p>
+            Dela Flowers, somos un grupo de artistas expertos en el arte
+            tradicional japonés del amigurumi. Nuestra pasión radica en crear
+            figuras tridimensionales utilizando hilos, conocidos por sus formas
+            suaves y redondas y sus delicados detalles. Cada pieza hecha a mano
+            es una obra de arte única, elaborada con amor y atención al detalle.
+          </p>
+
+          <div class="flex lg:flex-col gap-1 md:gap-4 items-center lg:items-start md:text-base text-sm">
+            <p
+              class="cursor-pointer hover:duration-200 hover:text-White bg-Olivo w-max p-2 rounded-lg hover:bg-Black text-White hover:scale-90"
+            >
+              <i class="fa-brands fa-facebook"></i> @Dela_Flowers
+            </p>
+            <p
+              class="cursor-pointer hover:duration-200 hover:text-White bg-Olivo w-max p-2 rounded-lg hover:bg-Black text-White hover:scale-90"
+            >
+              <i class="fa-brands fa-whatsapp"></i> +57 3112121232
+            </p>
+            <p
+              class="cursor-pointer hover:duration-200 hover:text-White bg-Olivo w-max p-2 rounded-lg hover:bg-Black text-White hover:scale-90"
+            >
+              <i class="fa-brands fa-instagram"></i> @Dela_Flowers
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section data-aos="fade-right" id="Services" class="my-12">
+      <div class="flex flex-col gap-4">
+        <h2 class="text-center font-bold text-xl">¿Que servicios ofrecemos?</h2>
+        <hr class="border-4 border-Olivo mb-6 w-1/2 m-auto" />
+      </div>
+
+      <div class="flex flex-col md:grid grid-cols-3 gap-6">
+        <Service
+          img="/IMGS/Services/Ami-1.webp"
+          alt="Creación personalizada"
+          title="Creación personalizada"
+          description="Permítanos crear una pieza única solo para usted o sus seres queridos con nuestras creaciones de amigurumi personalizadas."
+        />
+
+        <Service
+          img="/IMGS/Services/Ami-2.webp"
+          alt="Amigurumis Suaves"
+          title="Amigurumis Suaves"
+          description="Encuentra el Amigurumi suave y tierno perfecto para acurrucarte o decorar entre nuestra colección de creaciones hechas a mano."
+        />
+
+        <Service
+          img="/IMGS/Services/Ami-3.webp"
+          alt="Regalos Unicos"
+          title="Regalos Unicos"
+          description="Impresione a sus seres queridos con un regalo único y atento de nuestra colección de piezas de amigurumi hechas a mano."
+        />
+      </div>
+    </section>
+  </Container>
+</Layout>
