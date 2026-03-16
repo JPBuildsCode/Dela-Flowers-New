@@ -21,8 +21,11 @@ export default function GaleriaComponent() {
     { src: "/IMGS/ami-11.webp", alt: "Amigurumi #11" },
   ];
   return (
-    <div className="w-[85dvw] lg:w-[70dvw] m-auto overflow-hidden mt-24">
-      <section className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 my-12" data-aos="fade-left">
+    <div className="w-[85dvw] lg:w-[70dvw] m-auto overflow-hidden mt-24 lg:mt-0">
+      <section
+        className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 my-12"
+        data-aos="fade-left"
+      >
         {images.map((imagen, index) => (
           <img
             className="hover:cursor-pointer hover:scale-95 hover:duration-200 rounded-lg"
